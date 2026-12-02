@@ -3,6 +3,11 @@
   "Author": "Aba Gamer + (VTXG help me a lot during the process)",
   "Description": "Adds a new teleporting feature to black holes",
   "InstallDependencies": ["Syati_ObjectFactories", "Syati_Init"],
+  "SupportedGames": [
+        "SB4P",
+        "SB4E",
+        "SB4J"
+    ],
   "ModuleData" : [
     {
       "NameObjFactory" : [
